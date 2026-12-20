@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roshan Shibi — Creative</title>
+<meta name="claude:search" content="A bold, modern and creative personal career website for an Oracle Integration Cloud consultant. Visitors scroll a vivid coral hero with an animated data-flow graphic, a moving skills ticker, a sideways project carousel, education, certifications and a large contact section. Dark sections with coral accents and oversized display type, like a creative developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--hot:#ff4b2b;--ink:#0e0e0f;--paper:#f6f4f1;--dim:#a3a3a8;--card:#1a1a1c;--line:#2c2c30;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ink);color:var(--paper);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,Inter,sans-serif;margin:0;line-height:1.02}
+h2{font-size:clamp(40px,7vw,84px);letter-spacing:-.03em;margin-bottom:36px}
+h2 span{color:var(--hot)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,36px)}
+section{padding:clamp(64px,10vw,120px) 0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+#ld{position:fixed;inset:0;z-index:100;background:var(--ink);display:grid;place-items:center;transition:opacity .5s ease,visibility .5s}
+#ld.out{opacity:0;visibility:hidden}
+#ld div{display:grid;justify-items:center;gap:18px}
+#ld b{font-family:"Archivo Black",Syne,sans-serif;font-weight:400;font-size:clamp(44px,8vw,72px);letter-spacing:-.03em;color:var(--paper);animation:rise .6s ease both}
+#ld b i{font-style:normal;color:var(--hot)}
+#ld span{display:block;width:160px;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+#ld span::after{content:"";display:block;height:100%;width:100%;background:var(--hot);transform-origin:left;animation:fill 1s ease-in-out forwards}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style>
+<div id="ld" aria-hidden="true"><div><b>RS<i>/</i></b><span></span></div></div>
+<script>
+{const ld=document.getElementById('ld'),t0=Date.now(),rm=matchMedia('(prefers-reduced-motion:reduce)').matches,min=rm?0:1100;
+const hide=()=>setTimeout(()=>ld.classList.add('out'),Math.max(0,min-(Date.now()-t0)));
+if(document.readyState==='complete')hide();else addEventListener('load',hide);
+setTimeout(()=>ld.classList.add('out'),3000);}
+</script>
+
+<style>
+.hero{background:var(--ink);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:auto -10% -45% auto;width:70vw;max-width:900px;aspect-ratio:1;border-radius:50%;background:var(--hot);opacity:.95}
+.hero .wrap{position:relative}
+.hero nav{display:flex;justify-content:space-between;align-items:center;gap:16px;height:72px}
+.hero nav b{font-family:Syne;font-size:22px;font-weight:800}
+.hero nav b i{font-style:normal;color:var(--hot)}
+.hero nav div{display:flex;gap:4px;overflow-x:auto}
+.hero nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:999px;flex:none;color:var(--dim)}
+.hero nav a:hover,.hero nav a:focus-visible{color:var(--paper);background:var(--card)}
+@media(max-width:700px){.hero nav a:not(.c){display:none}}
+.hg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(36px,6vw,80px) 0 clamp(64px,9vw,110px)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--card)}
+.tag i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.18)}
+.hero h1{font-family:"Archivo Black",Syne,sans-serif;font-size:clamp(50px,8vw,104px);font-weight:400;letter-spacing:-.035em;line-height:.92;margin:22px 0 0}
+.hero h1 span{color:var(--hot)}
+.hero .sub{font-family:Syne;font-weight:700;font-size:clamp(22px,2.6vw,32px);line-height:1.15;margin:18px 0 0;max-width:18em}
+.hero p{font-size:17px;color:var(--dim);max-width:32em;margin:18px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--paper)}
+.cta a.p{background:var(--hot);border-color:var(--hot);color:var(--ink)}
+.cta a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.fl{background:#141416;border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.45);padding:22px clamp(18px,3vw,28px)}
+.fl h3{font-size:18px;margin:0 0 4px}
+.fl>p{margin:0 0 18px;font-size:14px;color:var(--dim)}
+.st{list-style:none;margin:0;padding:0;position:relative}
+.st::before{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:2px;background:var(--line)}
+.st li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:8px 0}
+.st i{width:44px;height:44px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:grid;place-items:center;font-style:normal;font-family:Syne;font-weight:800;font-size:15px;color:var(--dim);transition:.35s;position:relative;z-index:1}
+.st b{display:block;font-size:16px;font-weight:600;transition:.35s;color:var(--dim)}
+.st small{font-size:13.5px;color:#77777d}
+.st li.on i{background:var(--hot);border-color:var(--hot);color:var(--ink);box-shadow:0 0 0 6px rgba(255,75,43,.18)}
+.st li.on b{color:var(--paper)}
+.st li.done i{border-color:var(--hot);color:var(--hot)}
+.st li.done b{color:var(--paper)}
+@media(max-width:900px){.hg{grid-template-columns:minmax(0,1fr)}.hero::before{width:120vw;bottom:-70%}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <nav><b>RS<i>/</i></b><div><a href="#about">About</a><a href="#work">Experience</a><a href="#creds">Qualifications</a><a class="c" href="#contact">Contact</a></div></nav>
+    <div class="hg">
+      <div>
+        <span class="tag"><i></i>OIC Consultant · Aspire Systems</span>
+        <h1>Roshan<br>Shibi<span>.</span></h1>
+        <div class="sub">Connecting the dots. And the systems.</div>
+        <p>Oracle Integration Cloud developer for clients in the US, Australia and the Middle East.</p>
+        <div class="cta"><a class="p" href="#work">See my work</a><a href="Roshan_Shibi_Resume.pdf" target="_blank" rel="noopener">Download resume</a></div>
+      </div>
+      <div class="fl" aria-label="How Roshan builds an integration, in five steps">
+        <h3>How I build an integration</h3>
+        <p>From trigger to Fusion, with nothing lost along the way.</p>
+        <ol class="st" id="st">
+          <li><i>1</i><div><b>Trigger</b><small>REST call, schedule, file or business event</small></div></li>
+          <li><i>2</i><div><b>Map &amp; transform</b><small>XML / XSD mapping and validation</small></div></li>
+          <li><i>3</i><div><b>Load into Oracle Fusion</b><small>ERP / CX adapters, SOAP, FBDI, ESS jobs</small></div></li>
+          <li><i>4</i><div><b>Track every run</b><small>Audit logging and history in Oracle ATP</small></div></li>
+          <li><i>5</i><div><b>Catch errors</b><small>Centralized, reusable error handling</small></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.tick{background:var(--ink);border-block:1px solid var(--line);overflow:hidden;padding:20px 0;white-space:nowrap}
+.tick div{display:inline-flex;gap:40px;animation:roll 38s linear infinite;padding-right:40px}
+.tick span{font-family:Syne;font-weight:700;font-size:clamp(22px,3vw,34px);display:inline-flex;align-items:center;gap:40px}
+.tick span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--hot)}
+@keyframes roll{to{transform:translateX(-50%)}}
+</style>
+<div class="tick" aria-label="Skills: Oracle Integration Cloud, Oracle Fusion Financials, Oracle CX, REST and SOAP, FBDI, ESS jobs, BI Publisher, Oracle ATP, Oracle ADW, business events"><div id="tk"></div></div>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
+.ab p{font-size:clamp(18px,1.8vw,22px);line-height:1.5;margin:0 0 20px;color:var(--paper)}
+.ab p.s{font-size:16.5px;color:var(--dim)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}
+.nums div{background:var(--card);border-radius:18px;padding:22px}
+.nums b{display:block;font-family:Syne;font-size:clamp(40px,5vw,58px);line-height:1;color:var(--hot)}
+.nums span{color:var(--dim);font-size:14.5px}
+.sk{margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.sk h3{font-size:18px;margin-bottom:12px}
+.sk div div{display:flex;flex-wrap:wrap;gap:8px}
+.sk span{padding:7px 14px;border-radius:999px;background:var(--card);font-size:14.5px}
+.sk span.m{background:var(--hot);color:var(--ink);font-weight:600}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap">
+  <h2>Hi, I'm <span>Roshan.</span></h2>
+  <div class="ab">
+    <div>
+      <p>I turn business requirements into Oracle Integration Cloud workflows that run quietly and reliably in production.</p>
+      <p class="s">I work with functional consultants from design to go-live: REST and SOAP integrations, FBDI loads, ESS jobs and BIP reports, then monitoring and support once they're live. I also built a reusable, centralized error-handling integration that's used across multiple projects.</p>
+    </div>
+    <div class="nums">
+      <div><b>4+</b><span>years in OIC</span></div>
+      <div><b>5</b><span>client projects</span></div>
+      <div><b>3</b><span>regions served</span></div>
+      <div><b>4</b><span>Oracle certifications</span></div>
+    </div>
+  </div>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+#work{background:var(--paper);color:var(--ink)}
+#work h2 span{color:var(--hot)}
+.wh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.wh h2{margin:0}
+.wh p{margin:8px 0 0;color:#55555a;font-weight:500}
+.arw{display:flex;gap:10px}
+.arw button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);font-size:22px;cursor:pointer}
+.arw button:hover,.arw button:focus-visible{background:var(--ink);color:var(--paper)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 20px;scrollbar-width:thin}
+.pc{flex:0 0 min(86%,380px);scroll-snap-align:start;background:var(--ink);color:var(--paper);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:10px;min-height:400px}
+.pc .d{font-size:14px;color:var(--dim)}
+.pc .no{font-family:Syne;font-weight:800;font-size:15px;color:var(--ink);background:var(--hot);border-radius:999px;padding:3px 12px;align-self:flex-start}
+.pc h3{font-size:28px;letter-spacing:-.02em}
+.pc ul{margin:6px 0 0;padding-left:18px;color:#cfcfd4;font-size:15px}
+.pc ul li{margin-bottom:6px}
+.pc .tg{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding-top:12px}
+.pc .tg span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--dim)}
+.pc.now{background:var(--hot);color:var(--ink)}
+.pc.now .d,.pc.now ul{color:var(--ink)}
+.pc.now .no{background:var(--ink);color:var(--hot)}
+.pc.now .tg span{border-color:rgba(0,0,0,.3);color:var(--ink)}
+.role{margin-top:36px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;border-top:2px solid var(--ink);padding-top:22px}
+.role b{font-family:Syne;font-size:22px}
+.role span{color:#55555a;font-weight:500}
+</style>
+<section id="work"><div class="wrap">
+  <div class="wh">
+    <div><h2>Experience<span>.</span></h2><p><b style="color:var(--ink)">OIC Consultant · Aspire Systems, Kochi</b> · July 2022 – Present<br>Client projects, newest first.</p></div>
+    <div class="arw"><button id="pv" aria-label="Previous project">←</button><button id="nx" aria-label="Next project">→</button></div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Projects"></div>
+</div></section>
+
+<style>
+.cr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.cr h3{font-size:24px;margin-bottom:18px}
+.li{display:grid;gap:12px}
+.li div{background:var(--card);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:2px}
+.li small{color:var(--hot);font-weight:600;font-size:13.5px}
+.li b{font-size:17px;font-weight:600;line-height:1.35}
+.li span{color:var(--dim);font-size:14.5px}
+.aw{margin-top:28px;background:var(--hot);color:var(--ink);border-radius:24px;padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
+.aw svg{width:64px;height:64px}
+.aw b{font-family:Syne;font-size:clamp(26px,3.5vw,38px);display:block;line-height:1.05}
+.aw p{margin:8px 0 0;font-weight:500;max-width:40em}
+@media(max-width:860px){.cr{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.aw{grid-template-columns:minmax(0,1fr);gap:12px}.aw svg{width:40px;height:40px}}
+</style>
+<section id="creds"><div class="wrap">
+  <h2>Qualifications<span>.</span></h2>
+  <div class="cr">
+    <div><h3>Certifications</h3><div class="li" id="ce"></div></div>
+    <div><h3>Education &amp; languages</h3><div class="li">
+      <div><small>2020 – 2022</small><b>Master of Computer Applications (MCA)</b><span>Marian College Kuttikkanam (Autonomous), MG University</span></div>
+      <div><small>2017 – 2020</small><b>Bachelor of Computer Applications (BCA)</b><span>Marian College Kuttikkanam (Autonomous)</span></div>
+      <div><small>Languages</small><b>English · Malayalam</b></div>
+    </div></div>
+  </div>
+  <div class="aw">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0e0e0f" d="M12 2l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 16.8 6.1 20l1.3-6.5L2.5 8.9l6.6-.8z"/></svg>
+    <div><b>Role Star Award 2025</b><p>Aspire Systems, for delivering client integrations under tight deadlines and extending support over weekends.</p></div>
+  </div>
+</div></section>
+
+<style>
+#contact{border-top:1px solid var(--line)}
+#contact h2{font-size:clamp(48px,10vw,140px);line-height:.92}
+.big{display:inline-block;font-family:Syne;font-weight:700;font-size:clamp(20px,3.4vw,42px);color:var(--hot);text-decoration:none;border-bottom:3px solid var(--hot);overflow-wrap:anywhere;margin:6px 0 40px}
+.big:hover{color:var(--paper);border-color:var(--paper)}
+.cl{display:flex;flex-wrap:wrap;gap:12px}
+.cl a,.cl div{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;border:1.5px solid var(--line);text-decoration:none;font-weight:600}
+.cl a:hover{border-color:var(--hot);color:var(--hot)}
+footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{padding-top:24px;padding-bottom:32px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section id="contact"><div class="wrap">
+  <h2>Let's build<br>something <span>connected.</span></h2>
+  <a class="big" href="mailto:roshanshibi2015@gmail.com">roshanshibi2015@gmail.com</a>
+  <div class="cl">
+    <a href="https://www.linkedin.com/in/roshan-shibi-27033819b/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="Roshan_Shibi_Resume.pdf" target="_blank" rel="noopener">Resume (PDF) ↓</a>
+    <div>Kottayam, Kerala, India</div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Roshan Shibi</span><span>Oracle Integration Cloud · Oracle Fusion</span></div></footer>
+
+<script>
+{
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tk=['Oracle Integration Cloud','Oracle Fusion Financials','Oracle CX','REST & SOAP','FBDI','ESS jobs','BI Publisher','Oracle ATP','Oracle ADW','Business events','XML / XSD','SFTP'];
+const row=tk.map(t=>`<span>${esc(t)}</span>`).join('');
+document.getElementById('tk').innerHTML=row+row;
+const sts=[...document.querySelectorAll('#st li')];let cur=0;
+const paint=()=>{sts.forEach((l,i)=>{l.className=i<cur?'done':i===cur?'on':''});cur=(cur+1)%(sts.length+1)};
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)sts.forEach(l=>l.className='done');else{paint();setInterval(paint,1100)}
+
+
+const sk=[
+ ['Integration',['Oracle Integration Cloud','REST / SOAP','XML / XSD','SFTP','FBDI','ERP / CX adapters','Business events','Scheduled, app-driven & file-based integrations'],2],
+ ['Oracle applications',['Oracle Fusion Financials','Oracle CX','ESS jobs','BI Publisher','Oracle ATP','Oracle ADW'],2],
+ ['Tools & practice',['Postman','SoapUI','JIRA','Unit & UAT testing','TDD & test case documents','Documentation'],0]
+];
+document.getElementById('sk').innerHTML=sk.map(([h,l,m])=>`<div><h3>${esc(h)}</h3><div>${l.map((s,i)=>`<span class="${i<m?'m':''}">${esc(s)}</span>`).join('')}</div></div>`).join('');
+
+const pj=[
+ ['May 2026 – Present','Michaels',['OIC and Oracle Fusion ERP integrations through the Integration Services Gateway.','REST/SOAP APIs, Fusion ERP adapters, ESS jobs and Oracle ATP procedures.','Orchestration and monitoring, with ATP for tracking, audit logging and execution history.'],['OIC','Fusion ERP','Oracle ATP','ESS'],1],
+ ['Feb 2026 – May 2026','Zayed University',['Support project for Oracle Fusion and related enterprise integrations.','Monitoring, issue analysis, troubleshooting and enhancements.'],['OIC','Oracle Fusion','Support']],
+ ['Apr 2024 – May 2026','Dubai Investments',['Integrations across Oracle Fusion, Oracle CX, PMS and other enterprise apps.','Scheduled and app-driven integrations with REST/SOAP, ERP/CX adapters and business events.','Production support, change requests, deployment and KT sessions.'],['OIC','Oracle CX','Business events']],
+ ['Dec 2023 – Mar 2024','Docusign',['Support project for integrations between Oracle Fusion and external systems.','Scheduled and app-driven integrations, monitoring and troubleshooting.'],['OIC','Oracle Fusion']],
+ ['May 2023 – Nov 2023','RAG',['Analytics data from 6 RAG brands integrated through OIC into Oracle ADW.','Connected ShopperTrak, Zendesk and Tealium with scheduled, app-driven and file-based integrations.','TDD and test case documents.'],['OIC','Oracle ADW','Third-party apps']]
+];
+const rail=document.getElementById('rail');
+rail.innerHTML=pj.map(([d,n,b,t,now],i)=>`<article class="pc${now?' now':''}"><span class="no">${String(pj.length-i).padStart(2,'0')}${now?' · Current':''}</span><span class="d">${esc(d)}</span><h3>${esc(n)}</h3><ul>${b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="tg">${t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`).join('');
+const step=dir=>{const c=rail.querySelector('.pc');rail.scrollBy({left:dir*(c?c.offsetWidth+18:300),behavior:'smooth'})};
+document.getElementById('pv').addEventListener('click',()=>step(-1));
+document.getElementById('nx').addEventListener('click',()=>step(1));
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+const ce=[['Professional · 2022','Oracle Cloud Platform Application Integration Certified Professional'],['Foundations Associate · Rel 1','Oracle Fusion AI Agent Studio Foundations Associate'],['Foundations Associate · 2023','Oracle Cloud Infrastructure Certified Foundations Associate'],['Foundations Associate · 2023','Oracle Cloud Data Management Certified Foundations Associate']];
+document.getElementById('ce').innerHTML=ce.map(([s,b])=>`<div><small>${esc(s)}</small><b>${esc(b)}</b></div>`).join('');
+}
+</script>
+</body>
+</html>
